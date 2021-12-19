@@ -24,7 +24,7 @@ Doors Access API is a RESTful HTTP service responsible for mediating the process
 ASP NET Core Web Application targeting .NET 6.0 is used.
 
 Currently the service has such endpoints:
-![swagger](/images/swagger.jpg)
+[[/images/swagger.jpg|ALT swagger]]
  
 End-to-end across Doors Access API happy-path flow:
 1. Administrator creates a door configuration (PUT endpoint from DoorsConfiguration section)
@@ -69,7 +69,8 @@ Suggested technical improvements:
 
 ### Database
 SQL server is used for data storage. Scheme:
-![db](/images/db.jpg)
+
+[[/images/db.jpg|ALT db]]
  
 Data access layer uses lightweight Dapper library to interact with the database, which should be enough as DAL logic is quite simple.
 
