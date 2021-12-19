@@ -1,6 +1,6 @@
 # Doors access solution
 
-Main idea of the solution is to give users a possibility to open doors not only with a physical tag but digitally (e.g. through their mobile phone) as well. Users should also be able to view their history of entrances to accessed doors).
+Main idea of the solution is to give users a possibility to open doors not only with a physical tag but digitally (e.g. through their mobile phone) as well. Users should also be able to view their history of entrances to accessed doors.
 
 ## Proposed architecture
  
