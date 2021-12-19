@@ -3,7 +3,7 @@
 Main idea of the solution is to give users a possibility to open doors not only with a physical tag but digitally (e.g. through their mobile phone) as well. Users should also be able to view their history of entrances to accessed doors.
 
 ## Proposed architecture
- 
+[[/images/architecture.jpg|ALT architecture]]
 Door access events:
 * sent from DoorsAccessAPI: DoorAccessGranted, DoorAccessDenied, DeactivatedDoorAccessAttempt
 * sent from IoT side: DoorsOpened, DoorsClosed
@@ -24,6 +24,7 @@ Doors Access API is a RESTful HTTP service responsible for mediating the process
 ASP NET Core Web Application targeting .NET 6.0 is used.
 
 Currently the service has such endpoints:
+![swagger](/images/swagger.jpg)
  
 End-to-end across Doors Access API happy-path flow:
 1. Administrator creates a door configuration (PUT endpoint from DoorsConfiguration section)
@@ -68,6 +69,7 @@ Suggested technical improvements:
 
 ### Database
 SQL server is used for data storage. Scheme:
+![db](/images/db.jpg)
  
 Data access layer uses lightweight Dapper library to interact with the database, which should be enough as DAL logic is quite simple.
 
