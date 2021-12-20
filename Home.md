@@ -7,6 +7,7 @@ Main idea of the solution is to give users a possibility to open doors not only 
 Door access events:
 * sent from DoorsAccessAPI: DoorAccessGranted, DoorAccessDenied, DeactivatedDoorAccessAttempt
 * sent from IoT side: DoorsOpened, DoorsClosed
+
 Door access commands: OpenDoor, CloseDoor
 
 ## Identity server
