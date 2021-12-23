@@ -54,7 +54,7 @@ Suggested technical improvements:
    *  IoT integration layer would publish a DoorsOpened, DoorsClosed event after processing the information from IoT Hub.
 
    Subscribers:
-   * Service Bus triggered Azure Function which receives all kinds of events and saves them in persistent storage
+   * Service Bus triggered Doors Access History Azure Function which receives all kinds of events and saves them in persistent storage
    * Any other parties which may be interested in doors events analysis (for example, a reporting microservice)
 
    Doors Access History Function App will also contain HTTP-triggered Azure Function which would handle read operations.
